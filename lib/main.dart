@@ -69,9 +69,6 @@ class _ApplePayGatewayScreenState extends State<ApplePayGatewayScreen> {
   //   }
   // }
 
-  Future<void> _processPayment(String token) async {
-    // Your charge API call here
-  }
 
   @override
   Widget build(BuildContext context) {
